@@ -28,6 +28,12 @@ Files Used:
 
 * matches.csv
 * deliveries.csv
+  
+  ## Dataset Note
+
+The original IPL ball-by-ball dataset (`deliveries.csv`) is not included in this repository because of GitHub file size considerations.
+
+The project was developed and tested using the complete IPL dataset (2008–2024), containing 260,920 ball-by-ball records and 1,095 matches.
 
 Dataset Period:
 
